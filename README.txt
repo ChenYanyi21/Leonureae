@@ -15,15 +15,16 @@ Descriptions for each file.
 
 2_Single_Copy_Orthologue_Sequences.zip: The supposed single copy orthologue genes inferred by OrthoFinder.
 
-3_Hybpiper_res.zip: The results of sequence recovery.
+3_Hybpiper_res.zip: Heatmap plots of recovery and paralog.
 
-4_cp_genome_gb.zip: The annotated plastomes of 80 samples newly sequenced.
+4_cp_genome_gb.zip: The annotated plastomes.
 
 5_phylogeny.zip: Alignments and phylogenetic trees of Leonureae.
 
-6_dating: Intermediate data of molecular dating, including phylogenies of Lamiaceae used and the results of "gene shopping".
+6_dating: Phylogenies of Lamiaceae used and the dating results.
 
-If you have questions, please contact us by email: chenyanyi21@mails.ucas.ac.cn.
+
+If you have any questions, please contact us by email: chenyanyi21@mails.ucas.ac.cn.
 
 
 

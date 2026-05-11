@@ -1,6 +1,6 @@
 library(MSCquartets)
 
-csptr=read.tree("RAxML_bipartitions.con_GTRCAT")
+csptr=read.tree("ML.nwk")
 
 #非冲突模式四分CF期望分布
 pdf(file="expectedCDs.pdf")
@@ -8,7 +8,7 @@ expectedCFs(csptr, plot = TRUE, model = "T3", cex = 1)
 dev.off()
 
 #读取树文件
-sptree = read.tree("scog_38s_astral.nwk")
+sptree = read.tree("MSC.tre")
 gtrees = read.tree("genetree.nwk")
 
 tnames = taxonNames(gtrees)

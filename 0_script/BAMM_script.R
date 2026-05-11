@@ -8,9 +8,9 @@
 library(ape)
 library(phytools)
 
-trfn = "nctree_no_out.nwk"
+trfn = "Leo_nc_dated.nwk"
 tr = read.tree(trfn)
-pdf("nctree_no_out.pdf")
+pdf("Leo_nc_dated.pdf")
 plot(tr)
 axisPhylo()
 dev.off()
